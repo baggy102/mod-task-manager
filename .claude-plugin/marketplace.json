@@ -1,0 +1,5 @@
+{
+  "name": "mod-task-manager",
+  "owner": { "name": "baggy102" },
+  "plugins": [{ "name": "mod-102", "source": "./" }]
+}

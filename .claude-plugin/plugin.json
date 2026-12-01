@@ -1,0 +1,6 @@
+{
+  "name": "mod-102",
+  "version": "0.1.0",
+  "description": "Auto-collects unfinished tasks from every session of a project into a side-panel checklist with suggested deadlines.",
+  "types": "./types/index.d.ts"
+}
