@@ -11,3 +11,16 @@ Claude Code 세션 대화를 읽어, 아직 끝나지 않은 일을 프로젝트
 - 같은 프로젝트 루트에 저장된 세션을 한 그룹으로 봅니다.
 - 데이터는 로컬 플러그인 저장소에만 저장됩니다. 대화 분석에는 모델 호출이 사용됩니다.
 - 상세 기획은 `PROJECT.md`를 참고하세요.
+
+## 설치
+Claude Code 세션(터미널)에서:
+
+`/plugin install mod-102 --marketplace baggy102/mod-task-manager`
+
+셸에서:
+
+`claude plugin install mod-102 --marketplace baggy102/mod-task-manager`
+
+데스크톱 앱(로컬 폴더로 시작한 Code 세션)에서는 `/plugin`이 동작하지 않으니, 입력창 옆 + → Plugins → Add marketplace에 `baggy102/mod-task-manager`를 넣고 Add plugin으로 `mod-102`를 추가하세요.
+
+설치 후 세션에서 `/102`로 패널을 엽니다. `/102-reset`은 이 프로젝트의 태스크를 비우고 다시 분석합니다.

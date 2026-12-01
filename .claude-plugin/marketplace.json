@@ -1,5 +1,14 @@
 {
   "name": "mod-task-manager",
   "owner": { "name": "baggy102" },
-  "plugins": [{ "name": "mod-102", "source": "./" }]
+  "metadata": {
+    "description": "Claude Code mod that auto-collects unfinished tasks from a project's sessions into a side-panel checklist with suggested deadlines."
+  },
+  "plugins": [
+    {
+      "name": "mod-102",
+      "source": "./",
+      "description": "Auto task tracker side panel for Claude Code sessions."
+    }
+  ]
 }
